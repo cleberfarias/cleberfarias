@@ -4,7 +4,7 @@ Desenvolvedor focado em **Vue.js**, **React** e aplicações com **Inteligência
 
 - 🔭 Trabalhando atualmente com projetos em JavaScript/TypeScript envolvendo front-end e integrações com IA
 - 🌱 Sempre aprendendo novidades sobre Vue, React e ferramentas de IA generativa
-- 📫 Contato: site pessoal https://cleberdelgado.com.br/ e LinkedIn
+- 📫 Contato: site pessoal https://fdsoftware.com.br/ e LinkedIn
 - 📍 Florianópolis, Brasil
 
 #### Stack principal
